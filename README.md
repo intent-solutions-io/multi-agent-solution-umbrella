@@ -1,5 +1,7 @@
 # Multi Agent Solution Umbrella
 
+[![Umbrella checks](https://github.com/intent-solutions-io/multi-agent-solution-umbrella/actions/workflows/ci.yml/badge.svg)](https://github.com/intent-solutions-io/multi-agent-solution-umbrella/actions/workflows/ci.yml)
+
 This is the Intent Solutions project for testing how two developers can work on the same repository using independently operated coding agents. Each developer keeps their own checkout, credentials, and choice of agent.
 
 ## Existing components
