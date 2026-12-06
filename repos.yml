@@ -1,0 +1,22 @@
+repos:
+  - name: multi-agent-solution-umbrella
+    local_path: multi-agent-solution-umbrella
+    remote: https://github.com/intent-solutions-io/multi-agent-solution-umbrella.git
+    org: intent-solutions-io
+    visibility: public
+    layer: umbrella
+    role: Cross-project pilot design, roadmap, and evidence
+  - name: claude-code-slack-channel
+    local_path: claude-code-slack-channel
+    remote: https://github.com/jeremylongshore/claude-code-slack-channel.git
+    org: jeremylongshore
+    visibility: public
+    layer: plugin
+    role: Slack peer messaging and the local Claude Code bridge
+  - name: agent-governance-plane
+    local_path: agent-governance-plane
+    remote: https://github.com/jeremylongshore/agent-governance-plane.git
+    org: jeremylongshore
+    visibility: public
+    layer: engine
+    role: Harness adapters, policy decisions, and signed runtime evidence
